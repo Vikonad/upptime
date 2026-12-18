@@ -4,20 +4,22 @@
     "url": "https://vikonad.com",
     "icon": "https://icons.duckduckgo.com/ip3/vikonad.com.ico",
     "slug": "vikonad-website",
-    "status": "down",
-    "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.52%",
-    "time": 1077,
-    "timeDay": 660,
-    "timeWeek": 874,
-    "timeMonth": 1096,
-    "timeYear": 1077,
+    "status": "up",
+    "uptime": "99.28%",
+    "uptimeDay": "90.07%",
+    "uptimeWeek": "98.58%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "99.28%",
+    "time": 1068,
+    "timeDay": 650,
+    "timeWeek": 847,
+    "timeMonth": 1082,
+    "timeYear": 1068,
     "dailyMinutesDown": {
       "2026-11-12": 218,
-      "2026-11-11": 66
+      "2026-11-11": 66,
+      "2026-12-18": 117,
+      "2026-12-17": 26
     }
   }
 ]
